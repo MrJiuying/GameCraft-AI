@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+body {
+  margin: 0;
+  background-color: #0f1115; /* 设定我们专属的深空灰背景 */
+  color: white;
+}
